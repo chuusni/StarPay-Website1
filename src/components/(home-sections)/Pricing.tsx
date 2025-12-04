@@ -319,7 +319,7 @@ export default function Pricing() {
                             <button
                                 type="button"
                                 onClick={() => handleTabChange("buy")}
-                                className={`px-12 py-3 cursor-pointer rounded-full text-sm md:text-base font-semibold transition-all ${
+                                className={`px-12 py-3 cursor-pointer rounded-full text-sm md:text-base font-semibold transition-all duration-300 ${
                                     activeTab === "buy"
                                         ? "bg-[rgb(72,47,234)] text-white"
                                         : "bg-transparent text-black hover:bg-gray-100"
@@ -329,7 +329,7 @@ export default function Pricing() {
                             <button
                                 type="button"
                                 onClick={() => handleTabChange("lease")}
-                                className={`px-12 py-3 cursor-pointer rounded-full text-sm md:text-base font-semibold transition-all ${
+                                className={`px-12 py-3 cursor-pointer rounded-full text-sm md:text-base font-semibold transition-all duration-300 ${
                                     activeTab === "lease"
                                         ? "bg-[rgb(72,47,234)] text-white"
                                         : "bg-transparent text-black hover:bg-gray-100"

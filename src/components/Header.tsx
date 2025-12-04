@@ -2,9 +2,11 @@
 
 import React, {useState} from "react";
 import Link from "next/link";
+import {usePathname} from "next/navigation";
 
 const Header = () => {
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+    const pathname = usePathname();
 
     const navLinks = [
         {name: "Home", href: "/#home"},
@@ -18,8 +20,11 @@ const Header = () => {
         e: React.MouseEvent<HTMLAnchorElement>,
         href: string
     ) => {
-        // Only handle hash links on the same page
-        if (href.startsWith("/#") || href.startsWith("#")) {
+        // Only handle hash links on the home page
+        if (
+            pathname === "/" &&
+            (href.startsWith("/#") || href.startsWith("#"))
+        ) {
             e.preventDefault();
             const targetId = href.replace("/#", "").replace("#", "");
             const element = document.getElementById(targetId);
@@ -30,6 +35,7 @@ const Header = () => {
                 });
             }
         }
+        // For other pages, let the default Link behavior handle navigation
     };
 
     return (

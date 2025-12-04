@@ -268,7 +268,7 @@ const OrderForm = () => {
                         style={{animationDelay: "0.2s"}}>
                         {/* Buy/Lease Tabs */}
                         <div className="flex justify-center mb-8">
-                            <div className="inline-flex bg-white rounded-full p-1">
+                            <div className="inline-flex bg-white rounded-full p-1 px-1.5">
                                 <button
                                     type="button"
                                     onClick={() => setActiveTab("buy")}
